@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+bash /autograder/source/compile.sh
+cd /autograder/submission/
+python3 /autograder/source/run_tests.py
